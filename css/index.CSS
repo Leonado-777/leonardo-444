@@ -1,0 +1,140 @@
+* {
+ margin: 10px;
+ padding: 5px;
+ box-sizing: border-box;
+}
+
+body {
+    background-color: #011627 ;
+    font-family: 'Inter', sans-serif;
+    color: #FFF;
+
+}
+li{
+   list-style: none;
+   display: inline-block
+}
+a{
+    color: #066994;
+    text-decoration: none;
+
+}
+
+
+header {
+        
+  padding: 10px 20px;
+  background-color:#0f3950 ;
+  display: flex;
+  align-items: center;
+  border-bottom: 30px solid #125d61;
+  display: block ;
+  font-size: 20px;
+}
+
+header li :not(:last-of-type) {
+
+      margin-right: 15px;
+      
+}
+
+nav {
+ 
+     margin-left: auto;
+     
+}
+.minha_cara{
+   display: flex;
+   width: 100%;
+   justify-content: center;
+   gap: 50px;
+}
+
+.psicologico{
+  width: 250px;
+  height: 200px;
+  font-size: 400px;
+  border-radius: 500px;
+box-shadow: 3px 0px 18px white; 
+
+
+}
+
+.jj {
+
+  width: 700px;
+  height: 400px;
+  box-shadow: 0px -5px 25px white;
+
+}
+
+
+
+
+.ilumino1{
+
+display: block ;
+  margin: 0 auto;
+  width: 300px;
+  height: 300px;
+
+}
+div
+.descrição2 {
+  padding: 25px 50px;
+  background-color:#190124bb ;
+  display: flex;
+  align-items: center;
+  border-bottom: 10px solid #05033a;
+  display: block ;
+  font-size: 35px;
+
+
+}
+
+.box {
+  display: flex;
+  align-items: center;
+}
+
+.box div{
+  
+}
+
+.box img {
+  width: 600px;
+}
+
+.TAMANHO {
+
+padding: 20 40px;
+  background-color:#27aac1c1 ;
+  display: flex;
+  align-items: center;
+  border-bottom: 30px solid #2ea6a6;
+  display: block ;
+  font-size: 20px;
+  box-shadow: 5px 10px 30px rgb(112, 188, 255);
+}
+
+.TC {
+  padding: 10px 20px;
+  background-color:#061e49 ;
+  display: flex;
+  align-items: center;
+  display: block ;
+  font-size: 80px;
+  box-shadow: 5px 10px 20px rgb(177, 133, 255);
+}
+  
+
+.DC {
+padding: 10px 20px;
+  background-color:#050139 ;
+  display: flex;
+  align-items: center;
+  display: block ;
+  font-size: 30px;
+box-shadow: 5px 10px 18px rgb(88, 14, 24);
+
+}
